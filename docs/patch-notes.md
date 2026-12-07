@@ -92,3 +92,4 @@
 - patch 45 — falcon quasar — pixel invaders
 - patch 46 — falcon quasar — pixel invaders
 - patch 47 — falcon quasar — pixel invaders
+- patch 62 — falcon quasar — pixel invaders
