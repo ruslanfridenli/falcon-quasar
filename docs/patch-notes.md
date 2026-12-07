@@ -24,3 +24,4 @@
 - patch 23 — falcon quasar — pixel invaders
 - patch 24 — falcon quasar — pixel invaders
 - patch 25 — falcon quasar — pixel invaders
+- patch 26 — falcon quasar — pixel invaders
