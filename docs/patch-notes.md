@@ -69,3 +69,4 @@
 - patch 35 — falcon quasar — pixel invaders
 - patch 36 — falcon quasar — pixel invaders
 - patch 37 — falcon quasar — pixel invaders
+- patch 38 — falcon quasar — pixel invaders
