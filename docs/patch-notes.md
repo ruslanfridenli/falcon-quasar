@@ -63,3 +63,4 @@
 - patch 29 — falcon quasar — pixel invaders
 - patch 30 — falcon quasar — pixel invaders
 - patch 31 — falcon quasar — pixel invaders
+- patch 32 — falcon quasar — pixel invaders
