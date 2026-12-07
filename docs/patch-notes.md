@@ -87,3 +87,4 @@
 - patch 49 — falcon quasar — pixel invaders
 - patch 50 — falcon quasar — pixel invaders
 - patch 51 — falcon quasar — pixel invaders
+- patch 52 — falcon quasar — pixel invaders
