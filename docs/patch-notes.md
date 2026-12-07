@@ -31,3 +31,4 @@
 - patch 3 — falcon quasar — pixel invaders
 - patch 4 — falcon quasar — pixel invaders
 - patch 5 — falcon quasar — pixel invaders
+- patch 6 — falcon quasar — pixel invaders
